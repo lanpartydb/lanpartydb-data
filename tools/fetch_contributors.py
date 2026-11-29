@@ -11,7 +11,7 @@ import json
 from urllib.request import urlopen
 
 
-CONTRIBUTORS_URL = 'https://api.github.com/repos/lanpartydb/data/contributors'
+CONTRIBUTORS_URL = 'https://api.github.com/repos/lanpartydb/lanpartydb-data/contributors'
 
 
 Contributor = dict[str, str | int]
