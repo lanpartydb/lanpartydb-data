@@ -1,0 +1,19 @@
+slug = "lancamp-1-1"
+title = "BADENLAN LANCAMP 1.1"
+series_slug = "badenlan"
+start_on = 2026-11-27
+end_on = 2026-11-29
+seats = 10
+attendees = 4
+
+[location]
+name = "Jugendhaus St. Hubertus"
+country_code = "de"
+city = "Kappelrodeck"
+postal_code = "77876"
+street = "Schwend Jugendhaus 1"
+latitude = 48.546129
+longitude = 8.107436
+
+[links.website]
+url = "https://www.badenlan.de/"

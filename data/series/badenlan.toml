@@ -1,0 +1,6 @@
+slug = "badenlan"
+title = "BADENLAN"
+country_codes = ["de"]
+
+[links.website]
+url = "https://www.badenlan.de/"
