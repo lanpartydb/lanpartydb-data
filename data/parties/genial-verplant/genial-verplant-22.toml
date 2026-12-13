@@ -1,10 +1,10 @@
 slug = "genial-verplant-22"
-title = "genial verpLANt #28"
+title = "genial verpLANt #22"
 series_slug = "genial-verplant"
 organizer_entity = "total verpLANt e.V."
-start_on = 2022-10-21
-end_on = 2022-10-23
-seats = 240
+start_on = 2017-04-07
+end_on = 2017-04-09
+seats = 200
 
 [location]
 name = "Großsporthalle der Stadt Brake"
@@ -14,4 +14,4 @@ postal_code = "26919"
 street = "Philosophenweg 8"
 
 [links.website]
-url = "https://www.genial-verplant.de/turnier/?event_id=22&type=full"
+url = "https://www.genial-verplant.de/turnier/?event_id=15&type=full"

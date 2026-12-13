@@ -1,9 +1,9 @@
 slug = "genial-verplant-15"
-title = "genial verpLANt #22"
+title = "genial verpLANt #15"
 series_slug = "genial-verplant"
 organizer_entity = "total verpLANt e.V."
-start_on = 2017-04-07
-end_on = 2017-04-09
+start_on = 2013-10-11
+end_on = 2013-10-13
 seats = 200
 
 [location]
@@ -14,4 +14,4 @@ postal_code = "26919"
 street = "Philosophenweg 8"
 
 [links.website]
-url = "https://www.genial-verplant.de/turnier/?event_id=15&type=full"
+url = "https://www.genial-verplant.de/turnier/?event_id=7&type=full"
